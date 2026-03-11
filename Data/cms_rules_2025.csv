@@ -1,0 +1,251 @@
+Rule_ID,Type,Target,Change,Impact_Score,Description
+R2025_BUND_01,OPPS_Bundling,Orthopedics,APC Bundling,0.85,CMS 2025 OPPS Update: Orthopedic supply costs (HCPCS C1713) are now 'packaged' into APC 5114 flat fee. Separate pass-through billing is no longer permitted.
+R2025_SEPSIS_02,DRG_Logic,Internal Medicine,Reclassification,0.78,"2025 Sepsis Reclassification: Sepsis with Major Complications (MCC) now requires documented 'Organ System Failure' for DRG 871. Failure to document results in downcode to DRG 872, risking $4,200 loss per case."
+R2025_TKA_03,Site_of_Care,Orthopedics,Site-of-care shift,0.92,2025 TKA Shift: Total Knee Arthroplasty (TKA) procedures are being shifted from Inpatient (IPPS) to Outpatient (OPPS) for healthy populations. Projected reimbursement drop from $14k to $9k per case.
+R2025_CODE_05,Coding_Addition,Cardiology,New CPT Codes,0.45,CMS 2025 update adds new descriptor codes for remote cardiac monitoring. $250 increase in reimbursement per patient per month for eligible heart failure cases.
+R2025_NCD_06,NCD_LCD_Update,Neurology,Coverage Determination,0.72,New National Coverage Determination (NCD) for Alzheimer's therapeutics. Stringent clinical criteria for coverage must be met for Medicare payment eligibility.
+R2025_VBP_07,Value_Based_Program,General Surgery,Penalty Increase,0.55,MSSP Shared Savings Update: Increased weighting for surgical site infection metrics. Organizations in the bottom 25th percentile face up to 2% billing reduction.
+R2025_100,HCC_Revisions,Neurology,Weight Increase,0.59,2025 HCC_Revisions update for Neurology. Focus on Weight Increase with a systemic impact of 59.0%.
+R2025_101,Payment_Policy,Endocrinology,New CPT Codes,0.67,2025 Payment_Policy update for Endocrinology. Focus on New CPT Codes with a systemic impact of 67.0%.
+R2025_102,Telehealth,Internal Medicine,Inclusion Shift,0.57,2025 Telehealth update for Internal Medicine. Focus on Inclusion Shift with a systemic impact of 56.99999999999999%.
+R2025_103,HCC_Revisions,Gastroenterology,Rate Standardization,0.47,2025 HCC_Revisions update for Gastroenterology. Focus on Rate Standardization with a systemic impact of 47.0%.
+R2025_104,CC_MCC_Update,Gastroenterology,Rate Standardization,0.19,2025 CC_MCC_Update update for Gastroenterology. Focus on Rate Standardization with a systemic impact of 19.0%.
+R2025_105,Coding_Addition,Neurology,Coverage Determination,0.92,2025 Coding_Addition update for Neurology. Focus on Coverage Determination with a systemic impact of 92.0%.
+R2025_106,DRG_Logic,Urology,Readmission Adjustment,0.59,2025 DRG_Logic update for Urology. Focus on Readmission Adjustment with a systemic impact of 59.0%.
+R2025_107,Coding_Addition,Pulmonology,Rate Standardization,0.15,2025 Coding_Addition update for Pulmonology. Focus on Rate Standardization with a systemic impact of 15.0%.
+R2025_108,CC_MCC_Update,Nephrology,Reclassification,0.62,2025 CC_MCC_Update update for Nephrology. Focus on Reclassification with a systemic impact of 62.0%.
+R2025_109,Value_Based_Program,Urology,Inclusion Shift,0.82,2025 Value_Based_Program update for Urology. Focus on Inclusion Shift with a systemic impact of 82.0%.
+R2025_110,NCD_LCD_Update,Urology,Readmission Adjustment,0.6,2025 NCD_LCD_Update update for Urology. Focus on Readmission Adjustment with a systemic impact of 60.0%.
+R2025_111,Payment_Policy,Internal Medicine,Readmission Adjustment,0.25,2025 Payment_Policy update for Internal Medicine. Focus on Readmission Adjustment with a systemic impact of 25.0%.
+R2025_112,DRG_Logic,Endocrinology,Site-of-care shift,0.84,2025 DRG_Logic update for Endocrinology. Focus on Site-of-care shift with a systemic impact of 84.0%.
+R2025_113,Telehealth,Internal Medicine,Weight Shift,0.86,2025 Telehealth update for Internal Medicine. Focus on Weight Shift with a systemic impact of 86.0%.
+R2025_114,Quality_Penalty,Gastroenterology,APC Bundling,0.38,2025 Quality_Penalty update for Gastroenterology. Focus on APC Bundling with a systemic impact of 38.0%.
+R2025_115,NCD_LCD_Update,Endocrinology,New CPT Codes,0.38,2025 NCD_LCD_Update update for Endocrinology. Focus on New CPT Codes with a systemic impact of 38.0%.
+R2025_116,HCC_Revisions,Nephrology,Coverage Determination,0.3,2025 HCC_Revisions update for Nephrology. Focus on Coverage Determination with a systemic impact of 30.0%.
+R2025_117,Telehealth,Neurology,Reclassification,0.92,2025 Telehealth update for Neurology. Focus on Reclassification with a systemic impact of 92.0%.
+R2025_118,CC_MCC_Update,Oncology,Weight Increase,0.29,2025 CC_MCC_Update update for Oncology. Focus on Weight Increase with a systemic impact of 28.999999999999996%.
+R2025_119,Quality_Penalty,Urology,New CPT Codes,0.39,2025 Quality_Penalty update for Urology. Focus on New CPT Codes with a systemic impact of 39.0%.
+R2025_120,NCD_LCD_Update,General Surgery,Site-of-care shift,0.88,2025 NCD_LCD_Update update for General Surgery. Focus on Site-of-care shift with a systemic impact of 88.0%.
+R2025_121,NCD_LCD_Update,General Surgery,Weight Decrease,0.71,2025 NCD_LCD_Update update for General Surgery. Focus on Weight Decrease with a systemic impact of 71.0%.
+R2025_122,NCD_LCD_Update,Oncology,New CPT Codes,0.71,2025 NCD_LCD_Update update for Oncology. Focus on New CPT Codes with a systemic impact of 71.0%.
+R2025_123,DRG_Logic,General Surgery,Reclassification,0.54,2025 DRG_Logic update for General Surgery. Focus on Reclassification with a systemic impact of 54.0%.
+R2025_124,Quality_Penalty,Pulmonology,Inclusion Shift,0.54,2025 Quality_Penalty update for Pulmonology. Focus on Inclusion Shift with a systemic impact of 54.0%.
+R2025_125,Telehealth,General Surgery,Reclassification,0.69,2025 Telehealth update for General Surgery. Focus on Reclassification with a systemic impact of 69.0%.
+R2025_126,HCC_Revisions,Endocrinology,Weight Increase,0.46,2025 HCC_Revisions update for Endocrinology. Focus on Weight Increase with a systemic impact of 46.0%.
+R2025_127,Quality_Penalty,Urology,Weight Increase,0.95,2025 Quality_Penalty update for Urology. Focus on Weight Increase with a systemic impact of 95.0%.
+R2025_128,Site_of_Care,Endocrinology,Weight Increase,0.85,2025 Site_of_Care update for Endocrinology. Focus on Weight Increase with a systemic impact of 85.0%.
+R2025_129,HCC_Revisions,Nephrology,Weight Shift,0.28,2025 HCC_Revisions update for Nephrology. Focus on Weight Shift with a systemic impact of 28.000000000000004%.
+R2025_130,Telehealth,Internal Medicine,Rate Standardization,0.82,2025 Telehealth update for Internal Medicine. Focus on Rate Standardization with a systemic impact of 82.0%.
+R2025_131,Quality_Penalty,Orthopedics,Coverage Determination,0.89,2025 Quality_Penalty update for Orthopedics. Focus on Coverage Determination with a systemic impact of 89.0%.
+R2025_132,Telehealth,Nephrology,Readmission Adjustment,0.45,2025 Telehealth update for Nephrology. Focus on Readmission Adjustment with a systemic impact of 45.0%.
+R2025_133,Coding_Addition,Gastroenterology,APC Bundling,0.8,2025 Coding_Addition update for Gastroenterology. Focus on APC Bundling with a systemic impact of 80.0%.
+R2025_134,Site_of_Care,General Surgery,Reclassification,0.69,2025 Site_of_Care update for General Surgery. Focus on Reclassification with a systemic impact of 69.0%.
+R2025_135,NCD_LCD_Update,Oncology,Weight Increase,0.51,2025 NCD_LCD_Update update for Oncology. Focus on Weight Increase with a systemic impact of 51.0%.
+R2025_136,NCD_LCD_Update,Gastroenterology,Reclassification,0.75,2025 NCD_LCD_Update update for Gastroenterology. Focus on Reclassification with a systemic impact of 75.0%.
+R2025_137,OPPS_Bundling,Gastroenterology,Weight Increase,0.57,2025 OPPS_Bundling update for Gastroenterology. Focus on Weight Increase with a systemic impact of 56.99999999999999%.
+R2025_138,Payment_Policy,Nephrology,APC Bundling,0.9,2025 Payment_Policy update for Nephrology. Focus on APC Bundling with a systemic impact of 90.0%.
+R2025_139,Telehealth,Internal Medicine,Penalty Increase,0.63,2025 Telehealth update for Internal Medicine. Focus on Penalty Increase with a systemic impact of 63.0%.
+R2025_140,Quality_Penalty,Neurology,Reclassification,0.47,2025 Quality_Penalty update for Neurology. Focus on Reclassification with a systemic impact of 47.0%.
+R2025_141,OPPS_Bundling,Oncology,Weight Decrease,0.71,2025 OPPS_Bundling update for Oncology. Focus on Weight Decrease with a systemic impact of 71.0%.
+R2025_142,CC_MCC_Update,General Surgery,Rate Standardization,0.64,2025 CC_MCC_Update update for General Surgery. Focus on Rate Standardization with a systemic impact of 64.0%.
+R2025_143,Payment_Policy,Oncology,APC Bundling,0.91,2025 Payment_Policy update for Oncology. Focus on APC Bundling with a systemic impact of 91.0%.
+R2025_144,Telehealth,Cardiology,APC Bundling,0.48,2025 Telehealth update for Cardiology. Focus on APC Bundling with a systemic impact of 48.0%.
+R2025_145,NCD_LCD_Update,Internal Medicine,Penalty Increase,0.41,2025 NCD_LCD_Update update for Internal Medicine. Focus on Penalty Increase with a systemic impact of 41.0%.
+R2025_146,Value_Based_Program,Gastroenterology,Weight Decrease,0.58,2025 Value_Based_Program update for Gastroenterology. Focus on Weight Decrease with a systemic impact of 57.99999999999999%.
+R2025_147,Value_Based_Program,Gastroenterology,APC Bundling,0.51,2025 Value_Based_Program update for Gastroenterology. Focus on APC Bundling with a systemic impact of 51.0%.
+R2025_148,Coding_Addition,Gastroenterology,APC Bundling,0.53,2025 Coding_Addition update for Gastroenterology. Focus on APC Bundling with a systemic impact of 53.0%.
+R2025_149,OPPS_Bundling,Pulmonology,Rate Standardization,0.15,2025 OPPS_Bundling update for Pulmonology. Focus on Rate Standardization with a systemic impact of 15.0%.
+R2025_150,Value_Based_Program,Endocrinology,Penalty Increase,0.43,2025 Value_Based_Program update for Endocrinology. Focus on Penalty Increase with a systemic impact of 43.0%.
+R2025_151,CC_MCC_Update,Internal Medicine,Rate Standardization,0.28,2025 CC_MCC_Update update for Internal Medicine. Focus on Rate Standardization with a systemic impact of 28.000000000000004%.
+R2025_152,Site_of_Care,Nephrology,Penalty Increase,0.88,2025 Site_of_Care update for Nephrology. Focus on Penalty Increase with a systemic impact of 88.0%.
+R2025_153,OPPS_Bundling,Urology,Rate Standardization,0.31,2025 OPPS_Bundling update for Urology. Focus on Rate Standardization with a systemic impact of 31.0%.
+R2025_154,DRG_Logic,Endocrinology,Weight Shift,0.45,2025 DRG_Logic update for Endocrinology. Focus on Weight Shift with a systemic impact of 45.0%.
+R2025_155,DRG_Logic,Endocrinology,Coverage Determination,0.4,2025 DRG_Logic update for Endocrinology. Focus on Coverage Determination with a systemic impact of 40.0%.
+R2025_156,OPPS_Bundling,Nephrology,Coverage Determination,0.15,2025 OPPS_Bundling update for Nephrology. Focus on Coverage Determination with a systemic impact of 15.0%.
+R2025_157,HCC_Revisions,Endocrinology,Weight Decrease,0.23,2025 HCC_Revisions update for Endocrinology. Focus on Weight Decrease with a systemic impact of 23.0%.
+R2025_158,OPPS_Bundling,Internal Medicine,APC Bundling,0.46,2025 OPPS_Bundling update for Internal Medicine. Focus on APC Bundling with a systemic impact of 46.0%.
+R2025_159,Coding_Addition,Oncology,Rate Standardization,0.65,2025 Coding_Addition update for Oncology. Focus on Rate Standardization with a systemic impact of 65.0%.
+R2025_160,CC_MCC_Update,Oncology,Penalty Increase,0.18,2025 CC_MCC_Update update for Oncology. Focus on Penalty Increase with a systemic impact of 18.0%.
+R2025_161,Site_of_Care,Orthopedics,Reclassification,0.76,2025 Site_of_Care update for Orthopedics. Focus on Reclassification with a systemic impact of 76.0%.
+R2025_162,Quality_Penalty,Endocrinology,Readmission Adjustment,0.32,2025 Quality_Penalty update for Endocrinology. Focus on Readmission Adjustment with a systemic impact of 32.0%.
+R2025_163,Payment_Policy,Pulmonology,Site-of-care shift,0.44,2025 Payment_Policy update for Pulmonology. Focus on Site-of-care shift with a systemic impact of 44.0%.
+R2025_164,Coding_Addition,Nephrology,Penalty Increase,0.12,2025 Coding_Addition update for Nephrology. Focus on Penalty Increase with a systemic impact of 12.0%.
+R2025_165,Site_of_Care,General Surgery,New CPT Codes,0.41,2025 Site_of_Care update for General Surgery. Focus on New CPT Codes with a systemic impact of 41.0%.
+R2025_166,Coding_Addition,Oncology,Readmission Adjustment,0.86,2025 Coding_Addition update for Oncology. Focus on Readmission Adjustment with a systemic impact of 86.0%.
+R2025_167,Quality_Penalty,Cardiology,New CPT Codes,0.61,2025 Quality_Penalty update for Cardiology. Focus on New CPT Codes with a systemic impact of 61.0%.
+R2025_168,Quality_Penalty,Urology,New CPT Codes,0.58,2025 Quality_Penalty update for Urology. Focus on New CPT Codes with a systemic impact of 57.99999999999999%.
+R2025_169,Quality_Penalty,Internal Medicine,Site-of-care shift,0.81,2025 Quality_Penalty update for Internal Medicine. Focus on Site-of-care shift with a systemic impact of 81.0%.
+R2025_170,Value_Based_Program,Pulmonology,New CPT Codes,0.47,2025 Value_Based_Program update for Pulmonology. Focus on New CPT Codes with a systemic impact of 47.0%.
+R2025_171,Value_Based_Program,Neurology,Rate Standardization,0.38,2025 Value_Based_Program update for Neurology. Focus on Rate Standardization with a systemic impact of 38.0%.
+R2025_172,Value_Based_Program,Nephrology,Rate Standardization,0.94,2025 Value_Based_Program update for Nephrology. Focus on Rate Standardization with a systemic impact of 94.0%.
+R2025_173,Coding_Addition,General Surgery,Rate Standardization,0.17,2025 Coding_Addition update for General Surgery. Focus on Rate Standardization with a systemic impact of 17.0%.
+R2025_174,Value_Based_Program,Nephrology,Rate Standardization,0.79,2025 Value_Based_Program update for Nephrology. Focus on Rate Standardization with a systemic impact of 79.0%.
+R2025_175,Value_Based_Program,Gastroenterology,Coverage Determination,0.13,2025 Value_Based_Program update for Gastroenterology. Focus on Coverage Determination with a systemic impact of 13.0%.
+R2025_176,OPPS_Bundling,Neurology,New CPT Codes,0.8,2025 OPPS_Bundling update for Neurology. Focus on New CPT Codes with a systemic impact of 80.0%.
+R2025_177,Quality_Penalty,General Surgery,Penalty Increase,0.16,2025 Quality_Penalty update for General Surgery. Focus on Penalty Increase with a systemic impact of 16.0%.
+R2025_178,Coding_Addition,Gastroenterology,Weight Decrease,0.12,2025 Coding_Addition update for Gastroenterology. Focus on Weight Decrease with a systemic impact of 12.0%.
+R2025_179,DRG_Logic,Gastroenterology,Weight Shift,0.75,2025 DRG_Logic update for Gastroenterology. Focus on Weight Shift with a systemic impact of 75.0%.
+R2025_180,Coding_Addition,Pulmonology,Site-of-care shift,0.69,2025 Coding_Addition update for Pulmonology. Focus on Site-of-care shift with a systemic impact of 69.0%.
+R2025_181,Telehealth,General Surgery,Rate Standardization,0.72,2025 Telehealth update for General Surgery. Focus on Rate Standardization with a systemic impact of 72.0%.
+R2025_182,Coding_Addition,Pulmonology,Penalty Increase,0.36,2025 Coding_Addition update for Pulmonology. Focus on Penalty Increase with a systemic impact of 36.0%.
+R2025_183,CC_MCC_Update,Gastroenterology,Site-of-care shift,0.32,2025 CC_MCC_Update update for Gastroenterology. Focus on Site-of-care shift with a systemic impact of 32.0%.
+R2025_184,Site_of_Care,Orthopedics,Weight Shift,0.81,2025 Site_of_Care update for Orthopedics. Focus on Weight Shift with a systemic impact of 81.0%.
+R2025_185,Value_Based_Program,General Surgery,New CPT Codes,0.4,2025 Value_Based_Program update for General Surgery. Focus on New CPT Codes with a systemic impact of 40.0%.
+R2025_186,NCD_LCD_Update,General Surgery,Weight Increase,0.83,2025 NCD_LCD_Update update for General Surgery. Focus on Weight Increase with a systemic impact of 83.0%.
+R2025_187,DRG_Logic,Internal Medicine,APC Bundling,0.46,2025 DRG_Logic update for Internal Medicine. Focus on APC Bundling with a systemic impact of 46.0%.
+R2025_188,Coding_Addition,Orthopedics,Reclassification,0.39,2025 Coding_Addition update for Orthopedics. Focus on Reclassification with a systemic impact of 39.0%.
+R2025_189,Coding_Addition,Gastroenterology,Reclassification,0.49,2025 Coding_Addition update for Gastroenterology. Focus on Reclassification with a systemic impact of 49.0%.
+R2025_190,HCC_Revisions,Oncology,APC Bundling,0.9,2025 HCC_Revisions update for Oncology. Focus on APC Bundling with a systemic impact of 90.0%.
+R2025_191,Site_of_Care,Cardiology,Reclassification,0.24,2025 Site_of_Care update for Cardiology. Focus on Reclassification with a systemic impact of 24.0%.
+R2025_192,Coding_Addition,Gastroenterology,New CPT Codes,0.45,2025 Coding_Addition update for Gastroenterology. Focus on New CPT Codes with a systemic impact of 45.0%.
+R2025_193,Site_of_Care,General Surgery,Inclusion Shift,0.84,2025 Site_of_Care update for General Surgery. Focus on Inclusion Shift with a systemic impact of 84.0%.
+R2025_194,DRG_Logic,General Surgery,Weight Increase,0.65,2025 DRG_Logic update for General Surgery. Focus on Weight Increase with a systemic impact of 65.0%.
+R2025_195,NCD_LCD_Update,Orthopedics,APC Bundling,0.59,2025 NCD_LCD_Update update for Orthopedics. Focus on APC Bundling with a systemic impact of 59.0%.
+R2025_196,Site_of_Care,Nephrology,Weight Increase,0.13,2025 Site_of_Care update for Nephrology. Focus on Weight Increase with a systemic impact of 13.0%.
+R2025_197,DRG_Logic,Nephrology,Weight Decrease,0.57,2025 DRG_Logic update for Nephrology. Focus on Weight Decrease with a systemic impact of 56.99999999999999%.
+R2025_198,Telehealth,Gastroenterology,Weight Increase,0.33,2025 Telehealth update for Gastroenterology. Focus on Weight Increase with a systemic impact of 33.0%.
+R2025_199,Payment_Policy,Pulmonology,Reclassification,0.53,2025 Payment_Policy update for Pulmonology. Focus on Reclassification with a systemic impact of 53.0%.
+R2025_200,Site_of_Care,Neurology,Readmission Adjustment,0.16,2025 Site_of_Care update for Neurology. Focus on Readmission Adjustment with a systemic impact of 16.0%.
+R2025_201,Value_Based_Program,Oncology,New CPT Codes,0.14,2025 Value_Based_Program update for Oncology. Focus on New CPT Codes with a systemic impact of 14.000000000000002%.
+R2025_202,OPPS_Bundling,Oncology,Penalty Increase,0.9,2025 OPPS_Bundling update for Oncology. Focus on Penalty Increase with a systemic impact of 90.0%.
+R2025_203,CC_MCC_Update,Pulmonology,Penalty Increase,0.79,2025 CC_MCC_Update update for Pulmonology. Focus on Penalty Increase with a systemic impact of 79.0%.
+R2025_204,CC_MCC_Update,Endocrinology,Weight Shift,0.26,2025 CC_MCC_Update update for Endocrinology. Focus on Weight Shift with a systemic impact of 26.0%.
+R2025_205,DRG_Logic,Nephrology,Readmission Adjustment,0.6,2025 DRG_Logic update for Nephrology. Focus on Readmission Adjustment with a systemic impact of 60.0%.
+R2025_206,Payment_Policy,Pulmonology,Weight Shift,0.71,2025 Payment_Policy update for Pulmonology. Focus on Weight Shift with a systemic impact of 71.0%.
+R2025_207,Coding_Addition,Urology,Weight Decrease,0.33,2025 Coding_Addition update for Urology. Focus on Weight Decrease with a systemic impact of 33.0%.
+R2025_208,Coding_Addition,Gastroenterology,Inclusion Shift,0.69,2025 Coding_Addition update for Gastroenterology. Focus on Inclusion Shift with a systemic impact of 69.0%.
+R2025_209,NCD_LCD_Update,Pulmonology,Weight Decrease,0.28,2025 NCD_LCD_Update update for Pulmonology. Focus on Weight Decrease with a systemic impact of 28.000000000000004%.
+R2025_210,DRG_Logic,General Surgery,Readmission Adjustment,0.31,2025 DRG_Logic update for General Surgery. Focus on Readmission Adjustment with a systemic impact of 31.0%.
+R2025_211,Value_Based_Program,Endocrinology,Penalty Increase,0.18,2025 Value_Based_Program update for Endocrinology. Focus on Penalty Increase with a systemic impact of 18.0%.
+R2025_212,OPPS_Bundling,Urology,Coverage Determination,0.21,2025 OPPS_Bundling update for Urology. Focus on Coverage Determination with a systemic impact of 21.0%.
+R2025_213,Value_Based_Program,Urology,Site-of-care shift,0.84,2025 Value_Based_Program update for Urology. Focus on Site-of-care shift with a systemic impact of 84.0%.
+R2025_214,CC_MCC_Update,Pulmonology,Readmission Adjustment,0.23,2025 CC_MCC_Update update for Pulmonology. Focus on Readmission Adjustment with a systemic impact of 23.0%.
+R2025_215,HCC_Revisions,Oncology,Weight Decrease,0.83,2025 HCC_Revisions update for Oncology. Focus on Weight Decrease with a systemic impact of 83.0%.
+R2025_216,Quality_Penalty,Urology,Inclusion Shift,0.33,2025 Quality_Penalty update for Urology. Focus on Inclusion Shift with a systemic impact of 33.0%.
+R2025_217,HCC_Revisions,Urology,Site-of-care shift,0.92,2025 HCC_Revisions update for Urology. Focus on Site-of-care shift with a systemic impact of 92.0%.
+R2025_218,CC_MCC_Update,Urology,Rate Standardization,0.15,2025 CC_MCC_Update update for Urology. Focus on Rate Standardization with a systemic impact of 15.0%.
+R2025_219,CC_MCC_Update,Nephrology,Readmission Adjustment,0.62,2025 CC_MCC_Update update for Nephrology. Focus on Readmission Adjustment with a systemic impact of 62.0%.
+R2025_220,DRG_Logic,Oncology,Rate Standardization,0.57,2025 DRG_Logic update for Oncology. Focus on Rate Standardization with a systemic impact of 56.99999999999999%.
+R2025_221,CC_MCC_Update,Endocrinology,Readmission Adjustment,0.76,2025 CC_MCC_Update update for Endocrinology. Focus on Readmission Adjustment with a systemic impact of 76.0%.
+R2025_222,DRG_Logic,Orthopedics,Weight Increase,0.48,2025 DRG_Logic update for Orthopedics. Focus on Weight Increase with a systemic impact of 48.0%.
+R2025_223,Payment_Policy,Cardiology,Weight Decrease,0.47,2025 Payment_Policy update for Cardiology. Focus on Weight Decrease with a systemic impact of 47.0%.
+R2025_224,Coding_Addition,Neurology,Inclusion Shift,0.38,2025 Coding_Addition update for Neurology. Focus on Inclusion Shift with a systemic impact of 38.0%.
+R2025_225,Quality_Penalty,General Surgery,Weight Increase,0.42,2025 Quality_Penalty update for General Surgery. Focus on Weight Increase with a systemic impact of 42.0%.
+R2025_226,HCC_Revisions,Cardiology,Penalty Increase,0.64,2025 HCC_Revisions update for Cardiology. Focus on Penalty Increase with a systemic impact of 64.0%.
+R2025_227,DRG_Logic,Pulmonology,Penalty Increase,0.39,2025 DRG_Logic update for Pulmonology. Focus on Penalty Increase with a systemic impact of 39.0%.
+R2025_228,CC_MCC_Update,Urology,Reclassification,0.7,2025 CC_MCC_Update update for Urology. Focus on Reclassification with a systemic impact of 70.0%.
+R2025_229,DRG_Logic,Orthopedics,New CPT Codes,0.54,2025 DRG_Logic update for Orthopedics. Focus on New CPT Codes with a systemic impact of 54.0%.
+R2025_230,OPPS_Bundling,Gastroenterology,APC Bundling,0.61,2025 OPPS_Bundling update for Gastroenterology. Focus on APC Bundling with a systemic impact of 61.0%.
+R2025_231,Site_of_Care,Gastroenterology,Penalty Increase,0.2,2025 Site_of_Care update for Gastroenterology. Focus on Penalty Increase with a systemic impact of 20.0%.
+R2025_232,CC_MCC_Update,Nephrology,Weight Shift,0.35,2025 CC_MCC_Update update for Nephrology. Focus on Weight Shift with a systemic impact of 35.0%.
+R2025_233,DRG_Logic,Urology,Weight Increase,0.18,2025 DRG_Logic update for Urology. Focus on Weight Increase with a systemic impact of 18.0%.
+R2025_234,Value_Based_Program,Nephrology,New CPT Codes,0.71,2025 Value_Based_Program update for Nephrology. Focus on New CPT Codes with a systemic impact of 71.0%.
+R2025_235,Payment_Policy,Pulmonology,Weight Decrease,0.25,2025 Payment_Policy update for Pulmonology. Focus on Weight Decrease with a systemic impact of 25.0%.
+R2025_236,Payment_Policy,General Surgery,Coverage Determination,0.59,2025 Payment_Policy update for General Surgery. Focus on Coverage Determination with a systemic impact of 59.0%.
+R2025_237,Quality_Penalty,Orthopedics,Weight Shift,0.89,2025 Quality_Penalty update for Orthopedics. Focus on Weight Shift with a systemic impact of 89.0%.
+R2025_238,Coding_Addition,Cardiology,Rate Standardization,0.15,2025 Coding_Addition update for Cardiology. Focus on Rate Standardization with a systemic impact of 15.0%.
+R2025_239,Payment_Policy,Internal Medicine,Weight Increase,0.75,2025 Payment_Policy update for Internal Medicine. Focus on Weight Increase with a systemic impact of 75.0%.
+R2025_240,Quality_Penalty,Cardiology,Coverage Determination,0.31,2025 Quality_Penalty update for Cardiology. Focus on Coverage Determination with a systemic impact of 31.0%.
+R2025_241,Telehealth,Pulmonology,Rate Standardization,0.43,2025 Telehealth update for Pulmonology. Focus on Rate Standardization with a systemic impact of 43.0%.
+R2025_242,NCD_LCD_Update,Cardiology,Readmission Adjustment,0.63,2025 NCD_LCD_Update update for Cardiology. Focus on Readmission Adjustment with a systemic impact of 63.0%.
+R2025_243,OPPS_Bundling,Orthopedics,Readmission Adjustment,0.25,2025 OPPS_Bundling update for Orthopedics. Focus on Readmission Adjustment with a systemic impact of 25.0%.
+R2025_244,Telehealth,Endocrinology,Weight Increase,0.46,2025 Telehealth update for Endocrinology. Focus on Weight Increase with a systemic impact of 46.0%.
+R2025_245,Telehealth,Endocrinology,Weight Decrease,0.35,2025 Telehealth update for Endocrinology. Focus on Weight Decrease with a systemic impact of 35.0%.
+R2025_246,Quality_Penalty,General Surgery,APC Bundling,0.59,2025 Quality_Penalty update for General Surgery. Focus on APC Bundling with a systemic impact of 59.0%.
+R2025_247,Coding_Addition,Internal Medicine,Site-of-care shift,0.42,2025 Coding_Addition update for Internal Medicine. Focus on Site-of-care shift with a systemic impact of 42.0%.
+R2025_248,Value_Based_Program,Neurology,Rate Standardization,0.93,2025 Value_Based_Program update for Neurology. Focus on Rate Standardization with a systemic impact of 93.0%.
+R2025_249,HCC_Revisions,General Surgery,Weight Decrease,0.22,2025 HCC_Revisions update for General Surgery. Focus on Weight Decrease with a systemic impact of 22.0%.
+R2025_250,Telehealth,Endocrinology,Weight Shift,0.3,2025 Telehealth update for Endocrinology. Focus on Weight Shift with a systemic impact of 30.0%.
+R2025_251,Site_of_Care,Endocrinology,Readmission Adjustment,0.31,2025 Site_of_Care update for Endocrinology. Focus on Readmission Adjustment with a systemic impact of 31.0%.
+R2025_252,Site_of_Care,Neurology,Reclassification,0.49,2025 Site_of_Care update for Neurology. Focus on Reclassification with a systemic impact of 49.0%.
+R2025_253,Telehealth,Oncology,Weight Shift,0.32,2025 Telehealth update for Oncology. Focus on Weight Shift with a systemic impact of 32.0%.
+R2025_254,Quality_Penalty,Urology,Weight Decrease,0.93,2025 Quality_Penalty update for Urology. Focus on Weight Decrease with a systemic impact of 93.0%.
+R2025_255,Value_Based_Program,Pulmonology,Coverage Determination,0.16,2025 Value_Based_Program update for Pulmonology. Focus on Coverage Determination with a systemic impact of 16.0%.
+R2025_256,Quality_Penalty,Orthopedics,New CPT Codes,0.38,2025 Quality_Penalty update for Orthopedics. Focus on New CPT Codes with a systemic impact of 38.0%.
+R2025_257,Value_Based_Program,Nephrology,Weight Decrease,0.18,2025 Value_Based_Program update for Nephrology. Focus on Weight Decrease with a systemic impact of 18.0%.
+R2025_258,Site_of_Care,Gastroenterology,Weight Decrease,0.15,2025 Site_of_Care update for Gastroenterology. Focus on Weight Decrease with a systemic impact of 15.0%.
+R2025_259,Telehealth,Oncology,Weight Decrease,0.92,2025 Telehealth update for Oncology. Focus on Weight Decrease with a systemic impact of 92.0%.
+R2025_260,Telehealth,Orthopedics,Rate Standardization,0.15,2025 Telehealth update for Orthopedics. Focus on Rate Standardization with a systemic impact of 15.0%.
+R2025_261,Site_of_Care,Internal Medicine,Penalty Increase,0.36,2025 Site_of_Care update for Internal Medicine. Focus on Penalty Increase with a systemic impact of 36.0%.
+R2025_262,NCD_LCD_Update,Urology,Rate Standardization,0.54,2025 NCD_LCD_Update update for Urology. Focus on Rate Standardization with a systemic impact of 54.0%.
+R2025_263,NCD_LCD_Update,Internal Medicine,Coverage Determination,0.33,2025 NCD_LCD_Update update for Internal Medicine. Focus on Coverage Determination with a systemic impact of 33.0%.
+R2025_264,Value_Based_Program,Orthopedics,New CPT Codes,0.37,2025 Value_Based_Program update for Orthopedics. Focus on New CPT Codes with a systemic impact of 37.0%.
+R2025_265,Telehealth,Nephrology,Rate Standardization,0.48,2025 Telehealth update for Nephrology. Focus on Rate Standardization with a systemic impact of 48.0%.
+R2025_266,Value_Based_Program,Nephrology,Weight Shift,0.32,2025 Value_Based_Program update for Nephrology. Focus on Weight Shift with a systemic impact of 32.0%.
+R2025_267,NCD_LCD_Update,Nephrology,Inclusion Shift,0.2,2025 NCD_LCD_Update update for Nephrology. Focus on Inclusion Shift with a systemic impact of 20.0%.
+R2025_268,Payment_Policy,Orthopedics,Rate Standardization,0.5,2025 Payment_Policy update for Orthopedics. Focus on Rate Standardization with a systemic impact of 50.0%.
+R2025_269,Quality_Penalty,Cardiology,Coverage Determination,0.79,2025 Quality_Penalty update for Cardiology. Focus on Coverage Determination with a systemic impact of 79.0%.
+R2025_270,Quality_Penalty,Urology,New CPT Codes,0.95,2025 Quality_Penalty update for Urology. Focus on New CPT Codes with a systemic impact of 95.0%.
+R2025_271,CC_MCC_Update,Cardiology,Inclusion Shift,0.63,2025 CC_MCC_Update update for Cardiology. Focus on Inclusion Shift with a systemic impact of 63.0%.
+R2025_272,Telehealth,Nephrology,Rate Standardization,0.3,2025 Telehealth update for Nephrology. Focus on Rate Standardization with a systemic impact of 30.0%.
+R2025_273,Quality_Penalty,Internal Medicine,Weight Increase,0.84,2025 Quality_Penalty update for Internal Medicine. Focus on Weight Increase with a systemic impact of 84.0%.
+R2025_274,OPPS_Bundling,Neurology,New CPT Codes,0.92,2025 OPPS_Bundling update for Neurology. Focus on New CPT Codes with a systemic impact of 92.0%.
+R2025_275,Value_Based_Program,General Surgery,Weight Shift,0.3,2025 Value_Based_Program update for General Surgery. Focus on Weight Shift with a systemic impact of 30.0%.
+R2025_276,OPPS_Bundling,Oncology,Penalty Increase,0.37,2025 OPPS_Bundling update for Oncology. Focus on Penalty Increase with a systemic impact of 37.0%.
+R2025_277,Payment_Policy,Orthopedics,Rate Standardization,0.2,2025 Payment_Policy update for Orthopedics. Focus on Rate Standardization with a systemic impact of 20.0%.
+R2025_278,Coding_Addition,Cardiology,Weight Increase,0.16,2025 Coding_Addition update for Cardiology. Focus on Weight Increase with a systemic impact of 16.0%.
+R2025_279,Quality_Penalty,Orthopedics,Weight Decrease,0.82,2025 Quality_Penalty update for Orthopedics. Focus on Weight Decrease with a systemic impact of 82.0%.
+R2025_280,CC_MCC_Update,Oncology,Penalty Increase,0.83,2025 CC_MCC_Update update for Oncology. Focus on Penalty Increase with a systemic impact of 83.0%.
+R2025_281,Coding_Addition,Orthopedics,Readmission Adjustment,0.64,2025 Coding_Addition update for Orthopedics. Focus on Readmission Adjustment with a systemic impact of 64.0%.
+R2025_282,CC_MCC_Update,Gastroenterology,Penalty Increase,0.55,2025 CC_MCC_Update update for Gastroenterology. Focus on Penalty Increase with a systemic impact of 55.00000000000001%.
+R2025_283,CC_MCC_Update,Urology,Readmission Adjustment,0.41,2025 CC_MCC_Update update for Urology. Focus on Readmission Adjustment with a systemic impact of 41.0%.
+R2025_284,HCC_Revisions,Cardiology,New CPT Codes,0.53,2025 HCC_Revisions update for Cardiology. Focus on New CPT Codes with a systemic impact of 53.0%.
+R2025_285,Site_of_Care,Endocrinology,Penalty Increase,0.3,2025 Site_of_Care update for Endocrinology. Focus on Penalty Increase with a systemic impact of 30.0%.
+R2025_286,CC_MCC_Update,Gastroenterology,Rate Standardization,0.67,2025 CC_MCC_Update update for Gastroenterology. Focus on Rate Standardization with a systemic impact of 67.0%.
+R2025_287,Payment_Policy,Urology,Penalty Increase,0.29,2025 Payment_Policy update for Urology. Focus on Penalty Increase with a systemic impact of 28.999999999999996%.
+R2025_288,Site_of_Care,Gastroenterology,Penalty Increase,0.93,2025 Site_of_Care update for Gastroenterology. Focus on Penalty Increase with a systemic impact of 93.0%.
+R2025_289,Telehealth,Neurology,Weight Increase,0.67,2025 Telehealth update for Neurology. Focus on Weight Increase with a systemic impact of 67.0%.
+R2025_290,Site_of_Care,Urology,Reclassification,0.59,2025 Site_of_Care update for Urology. Focus on Reclassification with a systemic impact of 59.0%.
+R2025_291,Value_Based_Program,Orthopedics,Penalty Increase,0.37,2025 Value_Based_Program update for Orthopedics. Focus on Penalty Increase with a systemic impact of 37.0%.
+R2025_292,Telehealth,Gastroenterology,New CPT Codes,0.77,2025 Telehealth update for Gastroenterology. Focus on New CPT Codes with a systemic impact of 77.0%.
+R2025_293,NCD_LCD_Update,Internal Medicine,APC Bundling,0.39,2025 NCD_LCD_Update update for Internal Medicine. Focus on APC Bundling with a systemic impact of 39.0%.
+R2025_294,CC_MCC_Update,Internal Medicine,Coverage Determination,0.54,2025 CC_MCC_Update update for Internal Medicine. Focus on Coverage Determination with a systemic impact of 54.0%.
+R2025_295,NCD_LCD_Update,Internal Medicine,Rate Standardization,0.48,2025 NCD_LCD_Update update for Internal Medicine. Focus on Rate Standardization with a systemic impact of 48.0%.
+R2025_296,Site_of_Care,Gastroenterology,New CPT Codes,0.81,2025 Site_of_Care update for Gastroenterology. Focus on New CPT Codes with a systemic impact of 81.0%.
+R2025_297,HCC_Revisions,Neurology,Weight Decrease,0.54,2025 HCC_Revisions update for Neurology. Focus on Weight Decrease with a systemic impact of 54.0%.
+R2025_298,DRG_Logic,Pulmonology,Reclassification,0.72,2025 DRG_Logic update for Pulmonology. Focus on Reclassification with a systemic impact of 72.0%.
+R2025_299,Site_of_Care,Endocrinology,APC Bundling,0.43,2025 Site_of_Care update for Endocrinology. Focus on APC Bundling with a systemic impact of 43.0%.
+R2025_300,OPPS_Bundling,General Surgery,Coverage Determination,0.53,2025 OPPS_Bundling update for General Surgery. Focus on Coverage Determination with a systemic impact of 53.0%.
+R2025_301,Payment_Policy,Oncology,Inclusion Shift,0.36,2025 Payment_Policy update for Oncology. Focus on Inclusion Shift with a systemic impact of 36.0%.
+R2025_302,CC_MCC_Update,General Surgery,New CPT Codes,0.46,2025 CC_MCC_Update update for General Surgery. Focus on New CPT Codes with a systemic impact of 46.0%.
+R2025_303,OPPS_Bundling,General Surgery,Weight Shift,0.35,2025 OPPS_Bundling update for General Surgery. Focus on Weight Shift with a systemic impact of 35.0%.
+R2025_304,Coding_Addition,Orthopedics,Inclusion Shift,0.47,2025 Coding_Addition update for Orthopedics. Focus on Inclusion Shift with a systemic impact of 47.0%.
+R2025_305,HCC_Revisions,Endocrinology,Coverage Determination,0.8,2025 HCC_Revisions update for Endocrinology. Focus on Coverage Determination with a systemic impact of 80.0%.
+R2025_306,Coding_Addition,Internal Medicine,Coverage Determination,0.12,2025 Coding_Addition update for Internal Medicine. Focus on Coverage Determination with a systemic impact of 12.0%.
+R2025_307,DRG_Logic,Endocrinology,Readmission Adjustment,0.33,2025 DRG_Logic update for Endocrinology. Focus on Readmission Adjustment with a systemic impact of 33.0%.
+R2025_308,CC_MCC_Update,Orthopedics,APC Bundling,0.93,2025 CC_MCC_Update update for Orthopedics. Focus on APC Bundling with a systemic impact of 93.0%.
+R2025_309,Site_of_Care,Pulmonology,APC Bundling,0.7,2025 Site_of_Care update for Pulmonology. Focus on APC Bundling with a systemic impact of 70.0%.
+R2025_310,Coding_Addition,Urology,Coverage Determination,0.69,2025 Coding_Addition update for Urology. Focus on Coverage Determination with a systemic impact of 69.0%.
+R2025_311,DRG_Logic,Oncology,Weight Decrease,0.29,2025 DRG_Logic update for Oncology. Focus on Weight Decrease with a systemic impact of 28.999999999999996%.
+R2025_312,Quality_Penalty,Cardiology,Rate Standardization,0.49,2025 Quality_Penalty update for Cardiology. Focus on Rate Standardization with a systemic impact of 49.0%.
+R2025_313,Coding_Addition,Gastroenterology,Readmission Adjustment,0.18,2025 Coding_Addition update for Gastroenterology. Focus on Readmission Adjustment with a systemic impact of 18.0%.
+R2025_314,Telehealth,Internal Medicine,New CPT Codes,0.55,2025 Telehealth update for Internal Medicine. Focus on New CPT Codes with a systemic impact of 55.00000000000001%.
+R2025_315,Quality_Penalty,Endocrinology,Weight Shift,0.37,2025 Quality_Penalty update for Endocrinology. Focus on Weight Shift with a systemic impact of 37.0%.
+R2025_316,Value_Based_Program,Cardiology,Site-of-care shift,0.15,2025 Value_Based_Program update for Cardiology. Focus on Site-of-care shift with a systemic impact of 15.0%.
+R2025_317,Site_of_Care,Nephrology,Penalty Increase,0.25,2025 Site_of_Care update for Nephrology. Focus on Penalty Increase with a systemic impact of 25.0%.
+R2025_318,DRG_Logic,Urology,Rate Standardization,0.49,2025 DRG_Logic update for Urology. Focus on Rate Standardization with a systemic impact of 49.0%.
+R2025_319,Payment_Policy,Pulmonology,Weight Increase,0.28,2025 Payment_Policy update for Pulmonology. Focus on Weight Increase with a systemic impact of 28.000000000000004%.
+R2025_320,CC_MCC_Update,Orthopedics,Penalty Increase,0.37,2025 CC_MCC_Update update for Orthopedics. Focus on Penalty Increase with a systemic impact of 37.0%.
+R2025_321,Value_Based_Program,Orthopedics,Weight Decrease,0.54,2025 Value_Based_Program update for Orthopedics. Focus on Weight Decrease with a systemic impact of 54.0%.
+R2025_322,Coding_Addition,Cardiology,Weight Decrease,0.3,2025 Coding_Addition update for Cardiology. Focus on Weight Decrease with a systemic impact of 30.0%.
+R2025_323,Value_Based_Program,Urology,APC Bundling,0.27,2025 Value_Based_Program update for Urology. Focus on APC Bundling with a systemic impact of 27.0%.
+R2025_324,Coding_Addition,Nephrology,Inclusion Shift,0.71,2025 Coding_Addition update for Nephrology. Focus on Inclusion Shift with a systemic impact of 71.0%.
+R2025_325,CC_MCC_Update,Nephrology,Penalty Increase,0.86,2025 CC_MCC_Update update for Nephrology. Focus on Penalty Increase with a systemic impact of 86.0%.
+R2025_326,HCC_Revisions,Nephrology,Readmission Adjustment,0.37,2025 HCC_Revisions update for Nephrology. Focus on Readmission Adjustment with a systemic impact of 37.0%.
+R2025_327,OPPS_Bundling,General Surgery,Site-of-care shift,0.23,2025 OPPS_Bundling update for General Surgery. Focus on Site-of-care shift with a systemic impact of 23.0%.
+R2025_328,Telehealth,Internal Medicine,Reclassification,0.14,2025 Telehealth update for Internal Medicine. Focus on Reclassification with a systemic impact of 14.000000000000002%.
+R2025_329,HCC_Revisions,Oncology,Coverage Determination,0.71,2025 HCC_Revisions update for Oncology. Focus on Coverage Determination with a systemic impact of 71.0%.
+R2025_330,Site_of_Care,Gastroenterology,Reclassification,0.88,2025 Site_of_Care update for Gastroenterology. Focus on Reclassification with a systemic impact of 88.0%.
+R2025_331,Quality_Penalty,Orthopedics,Penalty Increase,0.76,2025 Quality_Penalty update for Orthopedics. Focus on Penalty Increase with a systemic impact of 76.0%.
+R2025_332,HCC_Revisions,Cardiology,Readmission Adjustment,0.71,2025 HCC_Revisions update for Cardiology. Focus on Readmission Adjustment with a systemic impact of 71.0%.
+R2025_333,CC_MCC_Update,Oncology,Readmission Adjustment,0.69,2025 CC_MCC_Update update for Oncology. Focus on Readmission Adjustment with a systemic impact of 69.0%.
+R2025_334,DRG_Logic,Internal Medicine,Penalty Increase,0.1,2025 DRG_Logic update for Internal Medicine. Focus on Penalty Increase with a systemic impact of 10.0%.
+R2025_335,Value_Based_Program,Nephrology,Penalty Increase,0.43,2025 Value_Based_Program update for Nephrology. Focus on Penalty Increase with a systemic impact of 43.0%.
+R2025_336,Telehealth,Gastroenterology,Site-of-care shift,0.81,2025 Telehealth update for Gastroenterology. Focus on Site-of-care shift with a systemic impact of 81.0%.
+R2025_337,Payment_Policy,Oncology,New CPT Codes,0.88,2025 Payment_Policy update for Oncology. Focus on New CPT Codes with a systemic impact of 88.0%.
+R2025_338,DRG_Logic,Gastroenterology,Weight Shift,0.17,2025 DRG_Logic update for Gastroenterology. Focus on Weight Shift with a systemic impact of 17.0%.
+R2025_339,Value_Based_Program,Nephrology,Weight Shift,0.37,2025 Value_Based_Program update for Nephrology. Focus on Weight Shift with a systemic impact of 37.0%.
+R2025_340,OPPS_Bundling,Nephrology,Rate Standardization,0.57,2025 OPPS_Bundling update for Nephrology. Focus on Rate Standardization with a systemic impact of 56.99999999999999%.
+R2025_341,CC_MCC_Update,Pulmonology,Weight Decrease,0.82,2025 CC_MCC_Update update for Pulmonology. Focus on Weight Decrease with a systemic impact of 82.0%.
+R2025_342,OPPS_Bundling,Orthopedics,Readmission Adjustment,0.35,2025 OPPS_Bundling update for Orthopedics. Focus on Readmission Adjustment with a systemic impact of 35.0%.
+R2025_343,HCC_Revisions,Internal Medicine,Site-of-care shift,0.61,2025 HCC_Revisions update for Internal Medicine. Focus on Site-of-care shift with a systemic impact of 61.0%.
